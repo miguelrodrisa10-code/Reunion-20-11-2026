@@ -1,0 +1,8 @@
+streamlit>=1.31
+scikit-learn
+pandas
+numpy
+joblib
+# Solo para red_neuronal.py (la app web y el script principal no lo necesitan):
+# torch
+# matplotlib
