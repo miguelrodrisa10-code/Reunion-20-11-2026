@@ -34,7 +34,7 @@ Los cuatro archivos deben estar en la misma carpeta.
 Necesitas Python 3.
 
 ```bash
-git clone https://github.com/TU_USUARIO/orientador-academico.git
+git clone https://github.com/miguelrodrisa10-code/orientador-academico.git
 cd orientador-academico
 pip install -r requirements.txt
 ```

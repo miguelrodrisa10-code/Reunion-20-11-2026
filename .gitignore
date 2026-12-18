@@ -1,0 +1,17 @@
+# Datos de alumnos y modelos entrenados: NUNCA se suben (son datos de menores)
+datos/
+*.csv
+*.xlsx
+*.xls
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
